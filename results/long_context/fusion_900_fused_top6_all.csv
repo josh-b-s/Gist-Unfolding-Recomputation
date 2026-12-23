@@ -1,0 +1,61 @@
+corpus,hops,tokens,em,f1,pred,gold
+0,2,101739,False,0.0,Lana Thomas,Queen dowager Clarisse Renaldi
+0,2,101739,False,0.0,Raleigh,Hayneville
+0,2,101739,False,0.0,Ub Iwerks,Walt Disney
+0,2,101739,False,0.0,Sleep-and-charge USB ports,PowerShare
+0,2,101739,False,0.6666666666666666,3rd century BC,as early as the 3rd century BC
+0,2,101739,False,0.0,Haydar Baş,Rohana Wijeweera
+0,2,101739,False,0.0,THE-QS World University Rankings,74th
+0,2,101739,True,1.0,Greek mythology,Greek mythology
+0,2,101739,True,1.0,Johan Remkes,Johan Remkes
+0,2,101739,True,1.0,Dottie Hinson,Dottie Hinson
+0,2,101739,True,1.0,Firefox,Firefox
+0,2,101739,True,1.0,Lacey Chabert,Lacey Chabert
+0,2,101739,True,1.0,Lech Wałęsa,Lech Wałęsa
+0,2,101739,False,0.0,Philadelphia Soul,Brooklyn Nets NBA
+0,2,101739,False,0.0,Andaman Sea,Chao Phraya River
+0,2,101739,False,0.8,207.77 million,207.77 million people
+0,2,101739,True,1.0,Benny Beaver,Benny Beaver
+0,2,101739,False,0.0,Thai Royal Family,Greek mythology
+0,2,101739,False,0.0,"at the crossroads of Europe, Asia, and Africa",its elevation makes it Israel's primary strategic early warning system
+0,2,101739,False,0.0,Opera Australia,The Australian Ballet
+0,3,101739,False,0.0,the Lend - Lease Act,blackmail
+0,3,101739,True,1.0,11 February 1929,11 February 1929
+0,3,101739,False,0.0,"July 1, 2011",1984
+0,3,101739,False,0.0,24.17 in,1905
+0,3,101739,False,0.0,11 March 1978,1776
+0,3,101739,False,0.0,1991,built in the 15th century
+0,3,101739,False,0.4,Warner Bros. Records,Warner Music Group
+0,3,101739,False,0.0,"October 17, 2017","March 29, 2018"
+0,3,101739,False,0.4,Warner Bros. Records,Warner Music Group
+0,3,101739,True,1.0,22,22
+0,3,101739,False,0.3333333333333333,The Philadelphia Greyhound Terminal,Toronto Coach Terminal
+0,3,101739,True,1.0,22,22
+0,3,101739,False,0.0,Albi Cathedral,Casa Loma
+0,3,101739,False,0.6666666666666665,to attend the conclave in Rome,for the conclave in Rome
+0,3,101739,False,0.0,1924,1905
+0,3,101739,False,0.0,Mt. Hood,Tualatin Mountains
+0,3,101739,False,0.3333333333333333,5000 years ago,about 400 years
+0,3,101739,False,0.0,Carolingian minuscule,Medieval Latin
+0,3,101739,False,0.0,Julie Andrews,Jenna - Louise Coleman
+0,3,101739,False,0.0,the early 1980s,1981
+0,4,101739,False,0.0,1961,1989
+0,4,101739,False,0.0,San Francisco,Rio Linda
+0,4,101739,False,0.0,Chinese,The dynasty regrouped and defeated the Portuguese
+0,4,101739,False,0.0,20th century,1930
+0,4,101739,True,1.0,1932,1932
+1,4,104026,False,0.0,Denny Hamlin,Mario Andretti
+1,4,104026,False,0.0,sixth century AD,1943–1992
+1,4,104026,True,1.0,2013,2013
+1,4,104026,False,0.0,1824,1839
+1,4,104026,False,0.0,1902,1932
+1,4,104026,False,0.0,the Soviet Union,Alfredo Stroessner's Paraguay
+1,4,104026,False,0.6666666666666666,South Carolina,Richland County
+1,4,104026,False,0.0,Jaffrey,Green Bay
+1,4,104026,False,0.0,18th century,1235
+1,4,104026,False,0.0,Assyria,1932
+1,4,104026,True,1.0,Mario Andretti,Mario Andretti
+1,4,104026,False,0.0,the Italian Plague of 1629–31,Confederate Gen. John Bell Hood
+1,4,104026,True,1.0,Mario Andretti,Mario Andretti
+1,4,104026,False,0.0,Kaleum District,Yangon Stock Exchange Joint Venture Co. Ltd
+1,4,104026,False,0.3333333333333333,Clemson University,University of South Carolina

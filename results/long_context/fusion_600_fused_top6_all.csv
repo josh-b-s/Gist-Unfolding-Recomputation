@@ -1,0 +1,61 @@
+corpus,hops,tokens,em,f1,pred,gold
+0,2,67228,False,0.0,Lana Thomas,Queen dowager Clarisse Renaldi
+0,2,67228,False,0.0,Lowndes County,Hayneville
+0,2,67228,True,1.0,Walt Disney,Walt Disney
+0,2,67228,False,0.0,Sleep-and-charge USB ports,PowerShare
+0,2,67228,False,0.6666666666666666,3rd century BC,as early as the 3rd century BC
+0,2,67228,False,0.0,Janatha Vimukthi Peramuna,Rohana Wijeweera
+0,2,67228,False,0.0,THE-QS World University Rankings,74th
+0,2,67228,True,1.0,Greek mythology,Greek mythology
+0,2,67228,True,1.0,Johan Remkes,Johan Remkes
+0,2,67228,True,1.0,Dottie Hinson,Dottie Hinson
+0,2,67228,True,1.0,Firefox,Firefox
+0,2,67228,True,1.0,Lacey Chabert,Lacey Chabert
+0,2,67228,True,1.0,Lech Wałęsa,Lech Wałęsa
+0,2,67228,False,0.0,Chicago White Sox,Brooklyn Nets NBA
+0,2,67228,True,1.0,Chao Phraya River,Chao Phraya River
+0,2,67228,True,1.0,207.77 million people,207.77 million people
+0,2,67228,False,0.0,Billiken,Benny Beaver
+0,2,67228,False,0.4,Greek Royal Family,Greek mythology
+0,2,67228,False,0.0,"at the crossroads of Europe, Asia, and Africa",its elevation makes it Israel's primary strategic early warning system
+0,2,67228,False,0.5,Tulsa Ballet,The Australian Ballet
+0,3,67228,False,0.6666666666666666,Japanese blackmail,blackmail
+0,3,67228,True,1.0,11 February 1929,11 February 1929
+0,3,67228,False,0.0,1964,1984
+0,3,67228,True,1.0,1905,1905
+0,3,67228,True,1.0,1776,1776
+0,3,67228,True,1.0,15th century,built in the 15th century
+0,3,67228,False,0.4,Warner Bros. Records,Warner Music Group
+0,3,67228,False,0.0,"October 17, 2017","March 29, 2018"
+0,3,67228,True,1.0,Warner Music Group,Warner Music Group
+0,3,67228,True,1.0,22,22
+1,3,70129,False,0.3333333333333333,Philadelphia Greyhound Terminal,Toronto Coach Terminal
+1,3,70129,True,1.0,22,22
+1,3,70129,False,0.0,Featherduster,Casa Loma
+1,3,70129,False,0.6666666666666665,to attend the conclave in Rome,for the conclave in Rome
+1,3,70129,False,0.0,1983,1905
+1,3,70129,False,0.0,Mt. Hood,Tualatin Mountains
+1,3,70129,False,0.3333333333333333,5000 years ago,about 400 years
+1,3,70129,False,0.0,Carolingian minuscule,Medieval Latin
+1,3,70129,True,1.0,Jenna Coleman,Jenna - Louise Coleman
+1,3,70129,True,1.0,1981,1981
+1,4,70129,False,0.0,1998,1989
+1,4,70129,False,0.0,"Green Bay, Wisconsin",Rio Linda
+1,4,70129,False,0.20000000000000004,1613 and Siam in 1614,The dynasty regrouped and defeated the Portuguese
+1,4,70129,False,0.0,1990s,1930
+1,4,70129,False,0.0,in Southwest Asia,1932
+1,4,70129,False,0.0,Denny Hamlin,Mario Andretti
+1,4,70129,False,0.0,sixth century AD,1943–1992
+1,4,70129,True,1.0,2013,2013
+1,4,70129,False,0.0,1824,1839
+1,4,70129,False,0.0,1902,1932
+1,4,70129,False,0.0,"Washington, D.C.",Alfredo Stroessner's Paraguay
+1,4,70129,False,0.0,U.S.,Richland County
+1,4,70129,False,0.0,Chambersburg,Green Bay
+1,4,70129,False,0.0,18th century,1235
+1,4,70129,False,0.0,"3,862,000 km",1932
+1,4,70129,True,1.0,Mario Andretti,Mario Andretti
+1,4,70129,False,0.0,William Sherman,Confederate Gen. John Bell Hood
+1,4,70129,False,0.0,Denny Hamlin,Mario Andretti
+1,4,70129,False,0.6,Yangon Stock Exchange,Yangon Stock Exchange Joint Venture Co. Ltd
+1,4,70129,False,0.0,Clemson,University of South Carolina

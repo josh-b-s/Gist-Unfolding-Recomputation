@@ -1,0 +1,181 @@
+hops,tokens,em,f1,subspan,pred,gold
+2,2256,False,0.0,False,The actress who plays the character Mia Thermopolis in *The Princess Diaries* also plays the character Olivia Benson in *Law & Order: Special Victims Unit,Queen dowager Clarisse Renaldi
+2,2591,False,0.08333333333333334,False,"The capital of the county where Fort Deposit is located is **Lowndes County**, Alabama. This is based on the information in Document [2], which states",Hayneville
+2,2486,False,0.0,False,"Based on the provided documents, the creator of Mickey Mouse's spouse is Minnie Mouse. This is explicitly stated in Document [1], which notes that Mickey Mouse",Walt Disney
+2,3091,False,0.0,False,The Dell feature that remains powered when the computer is off using a USB port is **Sleep-and-charge USB ports**. This allows devices to charge while the,PowerShare
+2,2766,False,0.0,False,"The star to which Solgränd is named after is **Sol**, which is the Sun.",as early as the 3rd century BC
+2,1919,False,0.0,False,"Dimuthu Bandara Abayakoon was founded by his father, Suresh Ganapat Abayakoon, in 2004.",Rohana Wijeweera
+2,2747,False,0.09523809523809523,True,"Based on the provided documents, Mario Pani's alma mater is the **National Autonomous University of Mexico (UNAM)**, which is ranked **74th in",74th
+2,2280,False,0.0,False,"The group of heroes that includes Aegialeus belongs to the **Argive heroes**. According to Document [1], Aegialeus was identified as",Greek mythology
+2,2792,False,0.0,False,"Based on the provided documents, there is no information about who was in charge of the area where Pavilion Welgelegen is located. The documents mention various buildings and",Johan Remkes
+2,2385,False,0.0,False,The character played by the actress who played Thelma in the movie *Thelma and Louise* is **Louise**.,Dottie Hinson
+2,2462,False,0.08,False,"Based on the provided documents, the resulting browser for Mozilla Messaging is **Thunderbird**. This is indicated in Document [1], which states that Mozilla Messaging was",Firefox
+2,3037,False,0.18181818181818182,True,"The original voice of the character Mila Kunis plays on *Family Guy* is Lacey Chabert. She voiced Meg Griffin during the first season,",Lacey Chabert
+2,3164,False,0.0,False,"In 1990, the country that Germany invaded and became the president was **East Germany**.",Lech Wałęsa
+2,2473,False,0.0,False,"Based on the provided documents, Jim Foster came up with the idea for arena football, and the team that would not see a home game where he conceived the concept",Brooklyn Nets NBA
+2,1703,False,0.10526315789473684,False,The river on which Pa Sak Jolasid Dam is located serves as the mouth of the Pa Sak River.,Chao Phraya River
+2,2304,False,0.0,False,"Based on the provided documents, the 2017 population of the country where Bedari was made is not explicitly stated. However, Document [1] mentions that",207.77 million people
+2,1929,False,0.4,True,The mascot of Oregon State University is Benny Beaver.,Benny Beaver
+2,1868,False,0.0,False,The person named after Sikyona is **Sikyona**.,Greek mythology
+2,2254,False,0.11764705882352941,True,"Based on the provided documents, the strategic geographical location of southern Lebanon in 1978 was critical for the security of Israel, as it was a key stronghold for",its elevation makes it Israel's primary strategic early warning system
+2,2399,False,0.11764705882352941,False,"Based on the provided documents, the top ballet company in the top bauxite producing country is **Tulsa Ballet**.",The Australian Ballet
+2,2374,False,0.19999999999999998,True,The Leone brothers started their band Madina Lake in 2005.,2005
+2,2577,False,0.26666666666666666,False,The Directory of Public Worship was approved by the **Scottish Parliament** since September 2004.,Scottish Parliament Building
+2,3014,False,0.0,False,"The physicist who developed an explanation for the photoelectric effect is **Hermann von Helmholtz**. According to Document [2], he proposed that light",Hans Albert Einstein
+2,2918,False,0.0,False,"The prison warden in the second movie in the series is played by **Bob Gunton**. This is confirmed in Document [2], which states that James",Simon Farnaby
+2,3124,False,0.0,False,"Based on the provided documents, the system of musical notation introduced in the 14th century used in the area where the Ottoman slave trade flourished was the **",John Kukuzelis
+2,2888,False,0.0,False,"Based on the provided documents, there is no information about who was in charge of the place where Castricum is located. The documents mention Castricum as",Johan Remkes
+2,2590,False,0.0,False,"The wife of the actor of Grace's boyfriend in *Grace and Frankie* is **Sheree J. Wilson**. According to Document [2], Grace's",Katharine Ross
+2,1887,False,0.0,False,"Based on the provided documents, the first cake mix came out when **William Jay Gaynor** was mayor of New York City. This is indicated in Document [",Fiorello La Guardia
+2,2931,False,0.09090909090909091,False,"Based on the provided documents, an example of a railroad line in the country first to invade Manchuria is the **Scinde Railway**. This line was",Yamanote Line loop
+2,2732,False,0.23529411764705882,True,The actor who played U.S. Marshal John Chisum in *True Grit* was John Wayne.,U.S. Marshal Rooster Cogburn
+2,2822,False,0.0,False,"Based on the provided documents, the law school at the university employing Bruce Nissen is **Washington University in St. Louis**.  ",100
+2,3286,False,0.16,False,"The total area in square miles for Los Angeles County is **3,143.6 square miles**. This information is based on the Metropolitan Statistical Area (MS",17.037 square miles
+2,1302,False,0.2857142857142857,True,"The performer of ""Adventures in Your Own Backyard"" is Patrick Watson, who is associated with the label Secret City Records.",Secret City Records
+2,2552,False,0.0,False,"Based on the provided documents, the person who acquired the parent company of the music service Beyoncé owns part of is **Bertelsmann**. This is",three different relationships he had in the past
+2,1945,False,0.2727272727272727,True,"Based on the provided documents, New York's mayor during the book's historical period was **Fiorello La Guardia**. He was elected in",Fiorello La Guardia
+2,2123,False,0.07692307692307693,False,"Based on the provided documents, Marie Rutkoski is part of the employer of **Brooklyn College**. This is indicated in Document [1], which states",City University of New York
+2,2854,False,0.0,False,"Based on the provided documents, the start date of ""Real Time with Bill Maher"" (the show referenced in Document [1]) is **February 21,","January 19, 2018"
+2,3181,False,0.2608695652173913,True,The beautiful country used as a backdrop for the movie *The Lord of the Rings* was founded on **6 February 1840**. This is based on,6 February 1840
+2,2223,False,0.0,False,"The author of ""Ravenswood: The Steelworkers' Victory and the Revival of American Labor"" is Kate Bronfenbrenner. She is",Cornell University
+2,2265,False,0.30769230769230765,False,The city where WOCA is located is in the state of Florida.,in Northern Florida
+2,2292,False,0.0,False,"Based on the provided documents, John's eldest son was crowned King John III of Brandenburg-Salzwedel in 1244. This is mentioned in",1216
+2,2303,False,0.0,False,The company known as the manufacturer of Agni-V was founded in the **1960s**. Agni-V is part of the Agni series of missiles,From the 1950s to the 1970s
+2,2732,False,0.08,False,"Based on the provided documents, the brother of the player who has won the most BBC Sports Personality of the Year awards is **Andy Murray**. According to Document",Jamie Murray
+2,2856,False,0.08333333333333334,False,"Based on the provided documents, the spouse of Queen Elizabeth II was **Philip, Duke of Edinburgh**. They were married on 20 November 1947 and",Philip Mountbatten
+2,3111,False,0.0,False,"The person who retained trust in Longchamp and went to the Holy Land was **Richard the Lionheart**, who went to the Third Crusade in 118",October
+2,2288,False,0.1904761904761905,True,"The Ozark Mountains are located within the state of **Oklahoma**, specifically in the northeastern corner of the state, near the Arkansas River and the foothills",northeastern Oklahoma
+2,2362,False,0.0,False,The producer of *Forest Warrior* is **Core Toons**.,Cordell Walker
+2,3253,False,0.0,False,"The spouse of the person who voices Smokey the Bear is not explicitly mentioned in the provided documents. However, based on general knowledge, the voice actor for",Katharine Ross
+2,2555,False,0.0,False,"Based on the provided documents, Pierre-Hugues Boisvenu is a member of the **Conservative Party of Canada** (now the Conservative Party of",Andrew Scheer
+2,2173,False,0.0,False,"The creator of Ruby Loftus Screwing a Breech Ring, Henry F. Phillips, was married to Ruby Loftus.",Harold Knight
+2,2642,False,0.07142857142857142,False,"Based on the provided documents, the person who purchased Tidal's parent company in 2015 is **Jay Z**. This is referenced in Document [1",three different relationships he had in the past
+2,3282,False,0.0,False,"Based on the provided documents, the guy defending stuff from the religious scripture that fits into a large, loose definition of legal literature is **Preston Nible",Josh McDowell
+2,2672,False,0.0,False,"Based on the provided documents, the spouse of the longest reigning British monarch is **Queen Elizabeth II**. She is the current monarch and has reigned longer than",Philip Mountbatten
+2,3049,False,0.0,False,The author of *An Essay on the History of Civil Society* who criticized social contract theorists is **Adam Ferguson**.,David Hume
+2,1753,False,0.3846153846153846,True,"Based on the provided documents, Lawrence Landweber was educated at the Brooklyn College, which is part of the City University of New York (CUNY).",City University of New York
+2,2273,False,0.19354838709677416,False,"The singer of the original version of ""Moon River,"" Audrey Hepburn, won a Tony Award for her performance in the 1961 Broadway production of ""Some",for Best Performance by a Leading Actress in a Play in Ondine
+2,2932,False,0.0,False,"Based on the provided documents, the famous leader of the Confederate Military who ended his fight in the Mexican-American War was **General Thomas J. ""Stonew",1848
+2,2547,False,0.33333333333333337,True,"Anna Benson's husband, Kris Benson, was a pitcher for the Pittsburgh Pirates.",Pittsburgh Pirates
+2,2399,False,0.08695652173913045,False,"Based on the provided documents, season 4 of ""The Bag or the Bat"" was part of the series that premiered on June 30, 2013","June 20, 2016"
+2,1308,False,0.125,False,"The Voshmgir District is located in Golestan Province, Iran.",in the north-east of the country south of the Caspian Sea
+3,2830,False,0.0,False,"Based on the provided documents, the U.S. believes that the country where Yaovabha Bongsanid's birthplace is located, Thailand, was",blackmail
+3,2505,False,0.0,False,"Based on the provided documents, the location of the Basilica named after the same saint as the Schleswig Cathedral and the head of the Catholic religion became its",11 February 1929
+3,2675,False,0.0,False,"The state where Coles Creek is located, Pennsylvania, reinstated the death penalty in 1978, following a referendum in 1976.",1984
+3,2568,False,0.0,False,"The wettest year for the city in the same county as Summit is 1987, with 7.2 inches of snowfall. This is documented in",1905
+3,2812,False,0.0,False,"The American colonies were lost by the country that owned the region that secured southern Lebanon in 1978, before it achieved country status, during the 2006",1776
+3,2706,False,0.3076923076923077,True,"The Palau de la Generalitat in Barcelona was built in the 15th century, and the man referred to as Martin of Aragon died in 141",built in the 15th century
+3,1935,False,0.14814814814814814,False,"The record label of the Shake What God Gave Ya performer is MCA Records, which was owned by MCA Inc. and later by Universal Music Group.",Warner Music Group
+3,2848,False,0.0,False,"The sport that Jim Wilson's Cleveland team as a member starts the regular season is **baseball**. According to Document [1], the 2001–","March 29, 2018"
+3,1956,False,0.07692307692307693,False,"Based on the provided documents, the record label of the Every Turn of the World performer is Sony Music. This is indicated in Document [2], which states that",Warner Music Group
+3,3178,False,0.0,False,The plague occurred in the city where the painter of *The Bacchanal of the Andrians* died **twice**.  ,22
+3,2611,False,0.0,False,"Based on the documents provided, the performer of ""Sleep Is the Enemy"" is Danko Jones, and according to Document [2], Danko Jones formed in",Toronto Coach Terminal
+3,2675,False,0.10526315789473684,True,"The creator of the Malchiostro Annunciation, Lorenzo Monaco, died in 1424. According to Document [2], plague occurred in Venice 22",22
+3,2212,False,0.19999999999999998,True,"The castle in the birthplace of the performer of ""Bound by the Beauty"" is **Casa Loma**. This is referenced in Document [2],",Casa Loma
+3,2781,False,0.0,False,"Based on the provided documents, there is no specific information about why Roncalli left the city where the creator of *The Entombment* died. The",for the conclave in Rome
+3,2289,False,0.0,False,"Based on the provided documents, the wettest year for the city within the county that houses Eric Marcus Municipal Airport is **1987**. This is supported by",1905
+3,2580,False,0.0,False,"Based on the provided documents, there is no specific mention of a mountain being visible from Portland in Oregon. The documents discuss Portland's geography, including its location within",Tualatin Mountains
+3,2935,False,0.0,False,"Based on the provided documents, Mao Yushi's birthplace was the capital city of Yaxing Coach's headquarters location for a short period of time.",about 400 years
+3,3096,False,0.09999999999999999,False,"The last name Sylvester originated from the Latin language, specifically from the classical Latin word *sylvester*, meaning ""wooded"" or ""wild."" This",Medieval Latin
+3,2210,False,0.0,False,"The actress who plays Queen Victoria in 1890 on the station that aired ""High Feather"" is **Lesley Joseph**.",Jenna - Louise Coleman
+3,2489,False,0.0,False,"Based on the provided documents, Nissan, the Acura Legend maker, and Scion Fuse manufacturer opened US assembly plants in the early 1980s.",1981
+3,2492,False,0.13793103448275862,False,"The RX 350 model of the luxury division of the company that manufactures Scion Fuse changed body style in 2012, when it was redesigned as a hybrid",Sales began worldwide in April 2012
+3,3086,False,0.0,False,"The film *The Beach* was primarily filmed in Thailand, with some scenes also shot in the United Kingdom. However, the specific location where Ercole Manfred",island Koh Phi Phi
+3,2336,False,0.11764705882352941,False,"Based on the provided documents, greyhound buses leave from the **Philadelphia Greyhound Terminal** in Philadelphia, Pennsylvania.",Toronto Coach Terminal
+3,2575,False,0.0,False,"The place where the author of *Princeps Pastorum* died became its own country in 1990, when the Vatican City state was established.",11 February 1929
+3,3235,False,0.17391304347826086,True,"Based on the provided documents, the dissolution of the privileges in Poland, the acquisition of Thuringian territory by Prussia in 1815, and the H",March Constitution of Poland
+3,2659,False,0.0,False,"Based on the provided documents, the population of the city in the same county as Allen in 1900 was **13,913**.","7,531"
+3,2975,False,0.10526315789473684,False,"The last name Sylvester originates from the Latin adjective *silvestris* meaning ""wooded"" or ""wild,"" which derives from the noun *silva",Medieval Latin
+3,2683,False,0.0,False,"Based on the provided documents, there is no specific information about where NASCAR races are held in the city that is in the same county as Eric Marcus Municipal Airport.",Tucson Raceway Park
+3,2822,False,0.0,False,"Based on the provided documents, the political party of Stewart and Harlan took control of the body that has Standing Rules derived from Article One that do not apply to",January 2015
+3,2902,False,0.0,False,The body of water by the city from which Astronautalis is from is the **Mississippi River**.,rises in northern Minnesota and meanders slowly southwards
+3,3015,False,0.1111111111111111,False,"The last name ""Sylvester"" comes from the Latin adjective *silvestris* meaning ""wooded"" or ""wild,"" which derives from the noun",Medieval Latin
+3,3222,False,0.0,False,"Based on the provided documents, the prominent figure at the radio division of the broadcast company that created the version of *The Biggest Loser* set in the country",Walter Sabo
+3,2069,False,0.0,False,"The city where the headquarters of Barton Premium Blend's manufacturer is located, Bardstown, Kentucky, elected its first black mayor in 1973. This is supported",1970s
+3,1725,False,0.09523809523809525,False,"The Tri-Tone Fascination's performer belongs to the record label **Warner Bros. Records**. This is based on Document [1], which states that",Warner Music Group
+3,2579,False,0.0,False,The former name of the country where Atika Suri studied is **Indonesia**. She graduated from the University of Indonesia in Jakarta.,Dutch East Indies
+3,2415,False,0.0,False,The location of the basilica named for the same saint as Bremen Cathedral became a country when it was established as the capital of the modern state of Vatican City,11 February 1929
+3,2679,False,0.0,False,"The post of Governor of Vatican City ended in 2001, when Pope John Paul II appointed Marchese Camillo Serafini as the last Governor of",1952
+3,2367,False,0.0,False,The place where the head of the Catholic region named after the same saint as the Dakovo Cathedral became its own country is **Vatican City**. This is,11 February 1929
+3,3300,False,0.4,True,The conflict developed between the United States and the Soviet Union.,Union of Soviet Socialist Republics
+3,3317,False,0.0,False,The president of the newly declared independent country of Timor-Leste is **Xanana Gusmão**. He was sworn in as Prime Minister on,Francisco Guterres
+3,2107,False,0.0,False,"The administrative territorial entity of Zone 5 Military Museum is located in **Mekelle Zone, Tigray Region, Ethiopia**.",South Central Coast
+3,2960,False,0.0,False,The publication year of the Molotov–Ribbentrop Pact by the successor of the president and general secretary of the Soviet Communist Party during the early,1948
+3,1873,False,0.0,False,"The UK label bought by the broadcast company that, along with ABC and the original network of *Undercovers*, is one of the major broadcasters based in New York",Oriole Records.
+3,1829,False,0.0,False,"John Phan's birthplace is in Vietnam, specifically in Hạ Hòa District, Phú Thọ Province.",South Central Coast
+3,2075,False,0.09523809523809525,False,"Based on the provided documents, the record label where Neil Young's co-singer on ""Four Strong Winds"" records is **Warner Bros. Records**.",Warner Music Group
+3,2573,False,0.0,False,"Nissan, the Acura Legend maker, and Scion owner opened their US assembly plants in 1985.",1981
+3,3073,False,0.08333333333333333,False,"The player who hit the first home run at the new location of Yankee Stadium was **Jorge Posada**. According to Document [2], Jorge Posada",New York Yankees
+3,2765,False,0.0,False,"Based on the provided documents, the composer of the song ""Speechless"" is Michael Jackson, and the song was written by him. Therefore, the person who",Lawrence Hilton - Jacobs
+3,2106,False,0.0,False,"Based on the provided documents, the term ""Seal"" in the operator of the list of destroyer classes of the USS Grouse refers to **United States","Sea, Air, and Land"
+3,3232,False,0.08695652173913045,True,"Based on the documents provided, conscription was introduced in Australia in 1964 under the National Service Act (1964). This is referenced in Document [2",1964
+3,1870,False,0.0,False,"The city with the Zone 5 Military Museum located in An Phú District, An Giang Province, Vietnam.",South Central Coast
+3,2950,False,0.1818181818181818,False,"Based on the provided documents, Auctor is in the **Latin** language.  ",Medieval Latin
+3,2374,False,0.125,True,"The city where Ill's performer was born, New Orleans, elected its first black mayor in the 1970s.",1970s
+3,2145,False,0.0909090909090909,False,"The body of water formed by the band Write This Down and the Ohio River is located in **Toledo, Ohio**.","at the city of Cairo, Illinois"
+3,1507,False,0.0,False,"The spouse of Miranda Lambert's performer, Miranda Lambert, belongs to the record label that released her debut album, ""Four the Record."" This is confirmed in Document",Warner Bros. Records
+3,1813,False,0.09999999999999999,False,"The owner of the record label for the Please Remember Me performer is Warner Bros. Records, as indicated in Document [2].",Warner Music Group
+3,2111,False,0.0,False,"The administrative territorial entity that contains the location of Eric Marcus Municipal Airport PBS station is **Pima County, Arizona**. This is based on the information that Eric",KUAT-TV 6
+3,2549,False,0.0,False,"The location of the head of the Catholic religion with a basilica named after the same saint as Mantua Cathedral became its own country in 2006, when",11 February 1929
+3,2973,False,0.0,False,"Based on the provided documents, the majority party in the House of Representatives took control of the rules of the House and Senate in **2011**. This is",January 2015
+3,2514,False,0.08695652173913045,True,"Based on the provided documents, the death penalty was reinstated in the state that contains the county where Howard Mill is located in 1984, after a similar",1984
+4,2418,False,0.0,False,The death penalty was abolished in the country near the country where the writer of *The Book Thief* is a citizen in 2011. This is supported by,1989
+4,2297,False,0.0,False,"The city that shares a border with the city where Douglas Engelbart, the inventor of the computer mouse, died during the gold rush is **Atherton, California",Rio Linda
+4,2975,False,0.13793103448275862,False,"Based on the provided documents, the Somali Muslim Ajuran Empire declared independence from the Portuguese economic monopoly in the Indian Ocean, which was located between Thailand and the country",The dynasty regrouped and defeated the Portuguese
+4,2059,False,0.0,False,"Based on the provided documents, the kingdom lying immediately to the north of the region prevailing with ""Near East"" disgrace and the region having the most growth in des",1930
+4,2752,False,0.0,False,"Based on the provided documents, the region that lies to the north of Israel and where Shamal is located is **Samarqand District** in Uzbekistan",1932
+4,2563,False,0.0,False,"Based on the provided documents, the winner of the Indy car race in the largest populated city in the state where the Oh Yeah performer is from is **Dario",Mario Andretti
+4,2805,False,0.0,False,"The word ""Slavs"" was used in the national anthem of Yugoslavia (then the Socialist Federal Republic of Yugoslavia) in 1943.",1943–1992
+4,2279,False,0.13333333333333333,True,"The most recent Bicycle Friendly Community Award was given to Santa Monica, California, in 2013.",2013
+4,2783,False,0.0,False,"Based on the provided documents, the city the 2010 Sony Ericsson Open – Men's Singles winner is from is **Miami**, Florida, which became the",1839
+4,3255,False,0.0,False,"Based on the provided documents, the region immediately north of the region where Aluf can be found is located in the **Arabian Peninsula** (specifically",1932
+4,2317,False,0.0,False,"Based on the provided documents, the only communist country to have an embassy in the United States was the Soviet Union (now Russia). However, none of the documents",Alfredo Stroessner's Paraguay
+4,3294,False,0.0,False,"Based on the provided documents, the country that contains the city sharing a border with the state capital of the US state filming the movie *The Patriot* is **",Richland County
+4,1799,False,0.0,False,"The seat of the county sharing a border with the county in which Miller Electric is headquartered is the city of **Appleton, Wisconsin**. This is because Miller",Green Bay
+4,2742,False,0.0,False,"Burma's name was changed from ""Myanmar"" to ""Burma"" between the country that hosted the tournament and the country where A Don is from.",1235
+4,2597,False,0.0,False,"Based on the provided documents, the region that lies to the north of where Israel is located and where The World is located is **Saudi Arabia**.  ",1932
+4,2232,False,0.0,False,"Based on the provided documents, the winner of the 1993 Indy Car Race in the largest city of Arizona (where Yuma is located) was **Johnny",Mario Andretti
+4,2453,False,0.0,False,"The death city of the artist responsible for ""Dunn Dunn"" is **Atlanta**, which was burned down during the Civil War. The first time black people declined",Confederate Gen. John Bell Hood
+4,3142,False,0.0,False,"Based on the provided documents, the performer of ""Tijuana Moods"" is Charles Mingus, who was born in Nogales, Arizona. According",Mario Andretti
+4,2692,False,0.2222222222222222,False,"Based on the provided documents, the business that began trading stocks in the winter of 2014 in country A is the **Yangon Stock Exchange (YSX",Yangon Stock Exchange Joint Venture Co. Ltd
+4,2746,False,0.08695652173913043,False,"Based on the provided documents, the state that has more national championships between a university and Fort Hill's city's university is **Texas**.",University of South Carolina
+4,2847,False,0.0,False,"Based on the provided documents, the region that lies to the north of the region where Aluf is located and the Persian Gulf is the **Arabian Sea",1930
+4,2995,False,0.0,False,"Based on the provided documents, the only communist country to have an embassy where a neutral country's military branch was unprepared is **Yugoslavia**.",Alfredo Stroessner's Paraguay
+4,3021,False,0.0,False,"Based on the provided documents, the performer of ""East Coasting"" is Charles Mingus, who was born in Nogales, Arizona. According to Document",Mario Andretti
+4,2761,False,0.0,False,"Based on the provided documents, there is no specific information about how people from whom the new coins were a proclamation of independence by the Somali Muslim Ajuran Empire were",The dynasty regrouped and defeated the Portuguese
+4,2366,False,0.0,False,"The Dutch arrived in the country near the Netherlands where the author of *The Book Thief* is a citizen. The author is Hans Mayssonnié, who",13 December 1642
+4,3083,False,0.0,False,The region that lies to the north of the region where Strangers No More took place and the Persian Gulf is the **Arabian Peninsula**. This is,1930
+4,2284,False,0.0,False,"The city founded by a former newspaper publisher selling supplies in the state where the valley girl accent originated is **Oakland, California**. This is supported by Document",Rio Linda
+4,2695,False,0.0,False,"Based on the provided documents, the only communist country to have an embassy where a ccTLD was "".cs"" was **Yugoslavia** (then",Alfredo Stroessner's Paraguay
+4,3021,False,0.0,False,"Based on the provided documents, the country that has the same co-official language as that of the movie about the city where Petar Trifunović",2016
+4,2909,False,0.06896551724137931,False,"Based on the provided documents, the Somali Muslim Ajuran Empire was expelled from the natural boundary between Thailand and the country where Nam Theun is found. This is",The dynasty regrouped and defeated the Portuguese
+4,2926,False,0.0,False,"Based on the provided documents, the performer of ""The Black Saint and the Sinner Lady"" is Charles Mingus. According to Document [2], Charles Ming",Mario Andretti
+4,2568,False,0.0,False,"Based on the provided documents, the area that shares a border with the city that was the work location of an individual who went to the U.S. state with",Rio Linda
+4,2353,False,0.0,False,"The most recent Bicycle Friendly Community Award was given to Santa Monica, California, in 2017. This award was part of the League of American Bicycl",2013
+4,2820,False,0.0,False,"Based on the provided documents, the country that first attended the Olympics as an independent team after using its co-official language in a movie named after a place where",2016
+4,2786,False,0.0,False,"Based on the provided documents, the people expelled from country A were the **Somalis**, specifically those who were part of the Ajuran Empire, which declared independence",The dynasty regrouped and defeated the Portuguese
+4,2935,False,0.15384615384615385,False,"Based on the provided documents, the Portuguese were expelled from the natural boundary between Portugal and Spain, which is the border of the Iberian Peninsula. Specifically,",The dynasty regrouped and defeated the Portuguese
+4,2613,False,0.0,False,The place where the Yongle Emperor greeted the person to whom the edict was addressed was the **Yongle Palace** in Nanjing. According to Document,about 400 years
+4,2218,False,0.0,False,"Based on the provided documents, the region immediately north of the region prevailing with the disgrace of Near East and the final destination for export crops was **Shiraz",1932
+4,2984,False,0.0,False,"The city that shares a border with the capital of the state where Levi Casey was born is **Oak Lawn, Illinois**. This is because Oak Lawn is located",Richland County
+4,3206,False,0.0,False,"Based on the provided documents, the opening day of the league that includes the team that played in the most games is **April 10, 2023**,","March 29, 2018"
+4,3111,False,0.0,False,"Based on the documents provided, there are several differences between Real Madrid and the team for the city Charles Edmund Nugent moved to in 1999.",two cities
+4,2979,False,0.09523809523809525,False,The navigator whose father explored the east coast of the region where Ignacio Esparza was later born is **John Cabot** (Giovanni Caboto,Sebastian Cabot
+4,2823,False,0.0,False,"Based on the provided documents, Hana Mandlíková was born in **Czechoslovakia** (now the Czech Republic), which invaded **Yug",Alfredo Stroessner's Paraguay
+4,2809,False,0.16,False,"The city that shares a border with the state capital of the state where Purrysburg is located is **Charleston, South Carolina**. Charleston is located in",Richland County
+4,3163,False,0.0,False,"Based on the provided documents, there is no information about where Jesus Varela preached a sermon on Marian devotion before his death. The documents mention his role as",Saxony-Anhalt
+4,2329,False,0.0,False,"The seat of the county sharing a border with the county where Don Werner was born is **Pulaski, Wisconsin**. This is because Pulaski",Green Bay
+4,2983,False,0.0,False,"Based on the provided documents, there is no specific information about how people from whom new coins were a proclamation of independence by the Somali Muslim Ajuran Empire were expelled",The dynasty regrouped and defeated the Portuguese
+4,2175,False,0.0,False,"The region immediately north of the region that prevailed with the disgrace of Near East and the terrain feature on which shamal is located was created in 1974,",1930
+4,2909,False,0.0,False,"Based on the provided documents, the country that agreed to a unified Germany inside the People's Socialist Republic of Albania was Libya. This agreement occurred in March 197",May 1990
+4,3183,False,0.0,False,"Based on the provided documents, there is no specific information about how people from whom new coins were a proclamation of independence by the Somali Muslim Ajuran Empire were expelled",The dynasty regrouped and defeated the Portuguese
+4,2660,False,0.0,False,"Based on the provided documents, the performer of the album ""Something Like a Bird"" is Charles Mingus. According to Document [2], Charles Mingus was",Mario Andretti
+4,2432,False,0.0,False,"Based on the provided documents, the region that lies to the north of Israel and where The World is located is the **Persian Gulf**. Specifically, The",1930
+4,3100,False,0.0,False,"The city that shares a border with the state capital of the state where Velma Barfield was born is located in **Tennessee**. Specifically, the city",Richland County
+4,2702,False,0.0,False,"Based on the provided documents, the region that lies to the north of Israel and where the most growth in desalination for agricultural use is taking place is **",1930
+4,2744,False,0.0,False,"Based on the provided documents, the country that hosted the tournament and the country where That Dam is located is Myanmar. According to Document [1], the 201",Thein Sein
+4,2878,False,0.0,False,"Based on the provided documents, the people from whom the new coins were a proclamation of independence by the Somali Muslim Ajuran Empire were expelled from the country between Thailand",The dynasty regrouped and defeated the Portuguese
+4,2328,False,0.0,False,"Based on the documents provided, alcohol sales start in state A at 5 am on New Year's Day, as stated in Document [2].",5am
+4,2578,False,0.0909090909090909,True,"The town WLUJ is licensed in Springfield, Illinois, became the capital of Illinois in 1839, and the statue of a Latin mother goddess is located",1839
+4,3092,False,0.07692307692307691,False,"Based on the provided documents, the county that shares a border with the county where the most populous city in the state where WDXQ can be found is located",Presque Isle County
+4,3005,False,0.0,False,The district where a sermon on Marian devotion was preached by the man who wanted to reform the religion of Victor Razafimahatratra is **Wittenberg,Saxony-Anhalt

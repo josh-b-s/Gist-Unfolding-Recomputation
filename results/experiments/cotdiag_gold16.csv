@@ -1,0 +1,271 @@
+id,hops,step,em,f1,hit,pred,gold
+2hop__219456_87295,2,1,True,1.0,True,Julie Andrews,Julie Andrews
+2hop__219456_87295,2,2,False,0.25,True,Queen dowager dowager dowager dowager dowager dowager dowager dowager dowager dowager dow,Queen dowager Clarisse Renaldi
+2hop__802991_443552,2,1,True,1.0,True,Lowndes County,Lowndes County
+2hop__802991_443552,2,2,True,1.0,True,Hayneville,Hayneville
+2hop__156085_436709,2,1,True,1.0,True,Minnie Mouse,Minnie Mouse
+2hop__156085_436709,2,2,True,1.0,True,Walt Disney,Walt Disney
+2hop__25788_25855,2,1,True,1.0,True,USB,USB
+2hop__25788_25855,2,2,True,1.0,True,PowerShare,PowerShare
+2hop__135822_46621,2,1,True,1.0,True,Sun,Sun
+2hop__135822_46621,2,2,False,0.6666666666666666,True,3rd century BC,as early as the 3rd century BC
+2hop__700093_455653,2,1,True,1.0,True,Janatha Vimukthi Peramuna,Janatha Vimukthi Peramuna
+2hop__700093_455653,2,2,True,1.0,True,Rohana Wijeweera,Rohana Wijeweera
+2hop__365236_19320,2,1,False,0.0,True,Illinois Institute of Technology,UNAM
+2hop__365236_19320,2,2,True,1.0,True,74th,74th
+2hop__771477_149987,2,1,True,1.0,True,Epigoni,Epigoni
+2hop__771477_149987,2,2,False,0.0,True,The Thebaid,Greek mythology
+2hop__276637_126089,2,1,True,1.0,True,North Holland,North Holland
+2hop__276637_126089,2,2,True,1.0,True,Johan Remkes,Johan Remkes
+2hop__79875_72187,2,1,True,1.0,True,Geena Davis,Geena Davis
+2hop__79875_72187,2,2,True,1.0,True,Dottie Hinson,Dottie Hinson
+2hop__141456_6455,2,1,False,0.6666666666666666,True,Mozilla,Mozilla Foundation
+2hop__141456_6455,2,2,True,1.0,True,Firefox,Firefox
+2hop__48033_90973,2,1,True,1.0,True,Meg Griffin,Meg Griffin
+2hop__48033_90973,2,2,True,1.0,True,Lacey Chabert,Lacey Chabert
+2hop__160092_80144,2,1,True,1.0,True,Poland,Poland
+2hop__160092_80144,2,2,True,1.0,True,Lech Wałęsa,Lech Wałęsa
+2hop__7906_78851,2,1,True,1.0,True,Madison Square Garden,Madison Square Garden
+2hop__7906_78851,2,2,False,0.0,True,New York Knicks,Brooklyn Nets NBA
+2hop__690412_526810,2,1,True,1.0,True,Pa Sak River,Pa Sak River
+2hop__690412_526810,2,2,True,1.0,True,Chao Phraya River,Chao Phraya River
+2hop__106864_80460,2,1,True,1.0,True,Pakistan,Pakistan
+2hop__106864_80460,2,2,False,0.0,True,207,207.77 million people
+2hop__347652_47134,2,1,True,1.0,True,Oregon State University,Oregon State University
+2hop__347652_47134,2,2,True,1.0,True,Benny Beaver,Benny Beaver
+2hop__136214_483189,2,1,True,1.0,True,Sicyon,Sicyon
+2hop__136214_483189,2,2,False,0.0,True,polis,Greek mythology
+2hop__17192_77606,2,1,True,1.0,True,Israel,Israel
+2hop__17192_77606,2,2,False,0.0,True,the ``eyes of the nation '',its elevation makes it Israel's primary strategic early warning system
+2hop__82378_158266,2,1,True,1.0,True,Australia,Australia
+2hop__82378_158266,2,2,False,0.0,True,Opera Australia,The Australian Ballet
+2hop__756620_127399,2,1,True,1.0,True,Madina Lake,Madina Lake
+2hop__756620_127399,2,2,True,1.0,True,2005,2005
+2hop__20268_42004,2,1,True,1.0,True,Scottish Parliament,Scottish Parliament
+2hop__20268_42004,2,2,False,0.0,True,Edinburgh,Scottish Parliament Building
+2hop__89403_602275,2,1,True,1.0,True,Albert Einstein,Albert Einstein
+2hop__89403_602275,2,2,True,1.0,True,Hans Albert Einstein,Hans Albert Einstein
+2hop__644898_64046,2,1,False,0.0,True,Wrexham,Paddington
+2hop__644898_64046,2,2,False,0.0,True,Hugh Bonneville,Simon Farnaby
+2hop__10900_21567,2,1,False,0.6666666666666666,True,the Balkans,in the Balkans
+2hop__10900_21567,2,2,True,1.0,True,John Kukuzelis,John Kukuzelis
+2hop__731956_126089,2,1,True,1.0,True,North Holland,North Holland
+2hop__731956_126089,2,2,True,1.0,True,Johan Remkes,Johan Remkes
+2hop__47808_198548,2,1,False,0.0,True,Martin Sheen,Sam Elliott
+2hop__47808_198548,2,2,True,1.0,True,Katharine Ross,Katharine Ross
+2hop__60229_1783,2,1,False,0.0,True,1930,During the Great Depression
+2hop__60229_1783,2,2,True,1.0,True,Fiorello La Guardia,Fiorello La Guardia
+2hop__33288_157788,2,1,True,1.0,True,Japan,Japan
+2hop__33288_157788,2,2,False,0.0,True,Tokyo,Yamanote Line loop
+2hop__95878_88628,2,1,True,1.0,True,John Wayne,John Wayne
+2hop__95878_88628,2,2,False,0.4,True,U.S,U.S. Marshal Rooster Cogburn
+3hop1__539312_744503_34754,3,1,False,0.0,True,Thailand,Grand Palace
+3hop1__539312_744503_34754,3,2,True,1.0,True,Thailand,Thailand
+3hop1__539312_744503_34754,3,3,False,0.6666666666666666,True,Japanese blackmail,blackmail
+3hop1__136083_87694_64412,3,1,False,0.0,True,St,Peter
+3hop1__136083_87694_64412,3,2,True,1.0,True,Vatican City,Vatican City
+3hop1__136083_87694_64412,3,3,True,1.0,True,11 February 1929,11 February 1929
+3hop1__491648_339990_15538,3,1,False,0.0,True,Pennsylvania,Columbia County
+3hop1__491648_339990_15538,3,2,True,1.0,True,Oregon,Oregon
+3hop1__491648_339990_15538,3,3,True,1.0,True,1984,1984
+3hop1__273571_834494_34053,3,1,True,1.0,True,Pima County,Pima County
+3hop1__273571_834494_34053,3,2,True,1.0,True,Tucson,Tucson
+3hop1__273571_834494_34053,3,3,False,0.0,True,July 1984,1905
+3hop1__17192_78396_54865,3,1,True,1.0,True,Israel,Israel
+3hop1__17192_78396_54865,3,2,False,0.0,True,Ottoman Empire,the British
+3hop1__17192_78396_54865,3,3,True,1.0,True,1776,1776
+3hop1__609479_503371_21711,3,1,True,1.0,True,Aragon,Aragon
+3hop1__609479_503371_21711,3,2,False,0.0,True,Sardinia,Barcelona
+3hop1__609479_503371_21711,3,3,False,0.6666666666666666,True,15th century,built in the 15th century
+3hop1__830700_538202_84283,3,1,True,1.0,True,James Otto,James Otto
+3hop1__830700_538202_84283,3,2,False,0.8,True,Warner Bros,Warner Bros. Records
+3hop1__830700_538202_84283,3,3,False,0.0,True,James Conkling,Warner Music Group
+3hop1__617062_127905_89859,3,1,False,0.0,True,Cleveland,Indians
+3hop1__617062_127905_89859,3,2,False,0.2222222222222222,True,member of? It is American League,Major League Baseball
+3hop1__617062_127905_89859,3,3,False,0.3333333333333333,True,"October 2, 2018","March 29, 2018"
+3hop1__568951_567566_84283,3,1,True,1.0,True,Christopher Cross,Christopher Cross
+3hop1__568951_567566_84283,3,2,False,0.8,True,Warner Bros,Warner Bros. Records
+3hop1__568951_567566_84283,3,3,False,0.0,True,James Conkling,Warner Music Group
+3hop1__108833_720914_41132,3,1,True,1.0,True,Titian,Titian
+3hop1__108833_720914_41132,3,2,True,1.0,True,Venice,Venice
+3hop1__108833_720914_41132,3,3,False,0.6666666666666666,True,22 times,22
+3hop1__389069_132457_47686,3,1,True,1.0,True,Danko Jones,Danko Jones
+3hop1__389069_132457_47686,3,2,True,1.0,True,Toronto,Toronto
+3hop1__389069_132457_47686,3,3,True,1.0,True,Toronto Coach Terminal,Toronto Coach Terminal
+3hop1__109196_720914_41132,3,1,True,1.0,True,Titian,Titian
+3hop1__109196_720914_41132,3,2,True,1.0,True,Venice,Venice
+3hop1__109196_720914_41132,3,3,False,0.6666666666666666,True,22 times,22
+3hop1__274148_792411_51423,3,1,True,1.0,True,Jane Siberry,Jane Siberry
+3hop1__274148_792411_51423,3,2,True,1.0,True,Toronto,Toronto
+3hop1__274148_792411_51423,3,3,True,1.0,True,Casa Loma,Casa Loma
+3hop1__844109_720914_27537,3,1,True,1.0,True,Titian,Titian
+3hop1__844109_720914_27537,3,2,True,1.0,True,Venice,Venice
+3hop1__844109_720914_27537,3,3,False,0.0,True,to become pope,for the conclave in Rome
+3hop1__354480_834494_34053,3,1,False,0.0,True,Ajo,Pima County
+3hop1__354480_834494_34053,3,2,False,0.0,True,"Pima County Natural Resources, Parks and Recreation",Tucson
+3hop1__354480_834494_34053,3,3,False,0.0,True,July 1984,1905
+3hop1__604991_339990_54675,3,1,False,0.0,True,Pennsylvania,Columbia County
+3hop1__604991_339990_54675,3,2,True,1.0,True,Oregon,Oregon
+3hop1__604991_339990_54675,3,3,False,0.0,True,Mt,Tualatin Mountains
+3hop2__326964_789654_7713,3,1,True,1.0,True,Yangzhou,Yangzhou
+3hop2__326964_789654_7713,3,2,True,1.0,True,Nanjing,Nanjing
+3hop2__326964_789654_7713,3,3,False,0.6666666666666666,True,about 500 years,about 400 years
+3hop2__90098_76623_10557,3,1,False,0.6666666666666666,True,Latin,from the Latin
+3hop2__90098_76623_10557,3,2,True,1.0,True,Charlemagne,Charlemagne
+3hop2__90098_76623_10557,3,3,False,0.0,True,Carolingian,Medieval Latin
+3hop2__49541_140875_51068,3,1,True,1.0,True,Victoria,Victoria
+3hop2__49541_140875_51068,3,2,True,1.0,True,PBS,PBS
+3hop2__49541_140875_51068,3,3,True,1.0,True,Jenna Louise Coleman,Jenna - Louise Coleman
+3hop2__132957_133264_40768,3,1,True,1.0,True,Honda,Honda
+3hop2__132957_133264_40768,3,2,True,1.0,True,Toyota,Toyota
+3hop2__132957_133264_40768,3,3,True,1.0,True,1981,1981
+3hop1__133264_40769_64047,3,1,True,1.0,True,Toyota,Toyota
+3hop1__133264_40769_64047,3,2,True,1.0,True,Lexus,Lexus
+3hop1__133264_40769_64047,3,3,False,0.5,True,April 2012,Sales began worldwide in April 2012
+3hop1__446612_160545_62931,3,1,False,0.0,True,Thailand,Bangkok
+3hop1__446612_160545_62931,3,2,True,1.0,True,Thailand,Thailand
+3hop1__446612_160545_62931,3,3,False,0.8571428571428571,True,Koh Phi Phi,island Koh Phi Phi
+3hop1__572324_568433_47686,3,1,False,0.6666666666666666,True,Nelvana Limited,Nelvana
+3hop1__572324_568433_47686,3,2,True,1.0,True,Toronto,Toronto
+3hop1__572324_568433_47686,3,3,True,1.0,True,Toronto Coach Terminal,Toronto Coach Terminal
+3hop1__497845_629431_64412,3,1,False,0.8,True,Pope John XXIII,John XXIII
+3hop1__497845_629431_64412,3,2,True,1.0,True,Vatican City,Vatican City
+3hop1__497845_629431_64412,3,3,True,1.0,True,11 February 1929,11 February 1929
+3hop2__20335_82856_9331,3,1,False,0.5,True,Prussia,the Kingdom of Prussia
+3hop2__20335_82856_9331,3,2,True,1.0,True,the Russian Empire,the Russian Empire
+3hop2__20335_82856_9331,3,3,False,0.75,True,March Constitution of 1791,March Constitution of Poland
+3hop1__516535_834494_33939,3,1,True,1.0,True,Pima County,Pima County
+3hop1__516535_834494_33939,3,2,False,0.0,True,"Pima County Natural Resources, Parks and Recreation",Tucson
+3hop1__516535_834494_33939,3,3,True,1.0,True,"7,531","7,531"
+3hop2__156850_90098_10557,3,1,False,0.0,True,Charles,Charlemagne
+3hop2__156850_90098_10557,3,2,False,0.6666666666666666,True,Latin,from the Latin
+3hop2__156850_90098_10557,3,3,True,1.0,True,Medieval Latin,Medieval Latin
+3hop1__354480_834494_34088,3,1,True,1.0,True,Pima County,Pima County
+3hop1__354480_834494_34088,3,2,True,1.0,True,Tucson,Tucson
+3hop1__354480_834494_34088,3,3,True,1.0,True,Tucson Raceway Park,Tucson Raceway Park
+3hop2__38326_92991_76291,3,1,False,0.0,True,Democrats,Republicans
+3hop2__38326_92991_76291,3,2,False,0.0,True,each house,The Senate
+3hop2__38326_92991_76291,3,3,True,1.0,True,January 2015,January 2015
+3hop1__152880_131926_87157,3,1,True,1.0,True,Minneapolis,Minneapolis
+3hop1__152880_131926_87157,3,2,True,1.0,True,Mississippi River,Mississippi River
+3hop1__152880_131926_87157,3,3,False,0.0,True,south,rises in northern Minnesota and meanders slowly southwards
+4hop1__58323_375563_161848_53331,4,1,True,1.0,True,Markus Zusak,Markus Zusak
+4hop1__58323_375563_161848_53331,4,2,True,1.0,True,Australia,Australia
+4hop1__58323_375563_161848_53331,4,3,True,1.0,True,New Zealand,New Zealand
+4hop1__58323_375563_161848_53331,4,4,False,0.0,True,1957,1989
+4hop1__161765_53706_795904_580996,4,1,True,1.0,True,California,California
+4hop1__161765_53706_795904_580996,4,2,True,1.0,True,Samuel Brannan,Samuel Brannan
+4hop1__161765_53706_795904_580996,4,3,True,1.0,True,Sacramento,Sacramento
+4hop1__161765_53706_795904_580996,4,4,False,0.0,True,Twin Rivers Unified School District,Rio Linda
+4hop3__507819_88460_30152_20999,4,1,True,1.0,True,Laos,Laos
+4hop3__507819_88460_30152_20999,4,2,False,0.0,True,the Mekong River,Myanmar
+4hop3__507819_88460_30152_20999,4,3,True,1.0,True,Portuguese,the Portuguese
+4hop3__507819_88460_30152_20999,4,4,False,0.0,True,the Mon of Upper Myanmar,The dynasty regrouped and defeated the Portuguese
+4hop2__9988_158985_70784_79935,4,1,True,1.0,True,"""Middle East""","""Middle East"""
+4hop2__9988_158985_70784_79935,4,2,True,1.0,True,the Persian Gulf,Persian Gulf
+4hop2__9988_158985_70784_79935,4,3,False,0.4,True,Arabia,Kingdom of Saudi Arabia
+4hop2__9988_158985_70784_79935,4,4,True,1.0,True,1930,1930
+4hop2__71753_261673_70784_61381,4,1,True,1.0,True,Middle East,"Middle East,"
+4hop2__71753_261673_70784_61381,4,2,True,1.0,True,Persian Gulf,Persian Gulf
+4hop2__71753_261673_70784_61381,4,3,False,0.4,True,Arabia,Kingdom of Saudi Arabia
+4hop2__71753_261673_70784_61381,4,4,True,1.0,True,1932,1932
+4hop1__726391_153080_33897_81096,4,1,True,1.0,True,Charles Mingus,Charles Mingus
+4hop1__726391_153080_33897_81096,4,2,False,0.0,True,Nogales,Arizona
+4hop1__726391_153080_33897_81096,4,3,False,0.0,True,Tucson,Phoenix
+4hop1__726391_153080_33897_81096,4,4,False,0.0,True,Johnny Rutherford,Mario Andretti
+4hop2__567956_14670_8987_8529,4,1,True,1.0,True,Czechoslovakia,Czechoslovakia
+4hop2__567956_14670_8987_8529,4,2,True,1.0,True,Army,the Army
+4hop2__567956_14670_8987_8529,4,3,False,0.0,True,the invasion of Czechoslovakia,Yugoslavia
+4hop2__567956_14670_8987_8529,4,4,False,0.0,True,1939–1945,1943–1992
+4hop1__152146_5274_458768_33677,4,1,True,1.0,True,Sony Music Entertainment,Sony Music Entertainment
+4hop1__152146_5274_458768_33677,4,2,True,1.0,True,Universal Music Group,Universal Music Group
+4hop1__152146_5274_458768_33677,4,3,True,1.0,True,Santa Monica,Santa Monica
+4hop1__152146_5274_458768_33677,4,4,False,0.0,True,November 2015,2013
+4hop3__773800_152874_161616_77103,4,1,True,1.0,True,Andy Roddick,Andy Roddick
+4hop3__773800_152874_161616_77103,4,2,True,1.0,True,Austin,Austin
+4hop3__773800_152874_161616_77103,4,3,True,1.0,True,Texas,"Texas,"
+4hop3__773800_152874_161616_77103,4,4,False,0.0,True,1837,1839
+4hop1__638988_17130_70784_61381,4,1,False,0.0,True,Iran,Israel
+4hop1__638988_17130_70784_61381,4,2,True,1.0,True,the Middle East,Middle East
+4hop1__638988_17130_70784_61381,4,3,False,0.0,True,Southwest Asia,Kingdom of Saudi Arabia
+4hop1__638988_17130_70784_61381,4,4,True,1.0,True,1932,1932
+4hop2__105527_14670_8987_8974,4,1,False,0.0,True,China,Czechoslovakia
+4hop2__105527_14670_8987_8974,4,2,True,1.0,True,Army,the Army
+4hop2__105527_14670_8987_8974,4,3,False,0.0,True,the invasion of Czechoslovakia,Yugoslavia
+4hop2__105527_14670_8987_8974,4,4,False,0.5,True,Paraguay,Alfredo Stroessner's Paraguay
+4hop1__199881_378185_282674_759393,4,1,True,1.0,True,Appleton,Appleton
+4hop1__199881_378185_282674_759393,4,2,True,1.0,True,Outagamie County,Outagamie County
+4hop1__199881_378185_282674_759393,4,3,True,1.0,True,Brown County,Brown County
+4hop1__199881_378185_282674_759393,4,4,True,1.0,True,Green Bay,Green Bay
+4hop2__161602_474028_88460_63559,4,1,True,1.0,True,Thailand,Thailand
+4hop2__161602_474028_88460_63559,4,2,True,1.0,True,Laos,Laos
+4hop2__161602_474028_88460_63559,4,3,False,0.0,True,the Indian Ocean,Myanmar
+4hop2__161602_474028_88460_63559,4,4,False,0.0,True,1234 CE,1235
+4hop2__71753_685934_70784_61381,4,1,True,1.0,True,Middle East,"Middle East,"
+4hop2__71753_685934_70784_61381,4,2,True,1.0,True,Persian Gulf,Persian Gulf
+4hop2__71753_685934_70784_61381,4,3,False,0.4,True,Arabia,Kingdom of Saudi Arabia
+4hop2__71753_685934_70784_61381,4,4,True,1.0,True,1932,1932
+4hop1__342858_131850_159767_81096,4,1,True,1.0,True,Yuma County,Yuma County
+4hop1__342858_131850_159767_81096,4,2,True,1.0,True,Arizona,Arizona
+4hop1__342858_131850_159767_81096,4,3,True,1.0,True,Phoenix,Phoenix
+4hop1__342858_131850_159767_81096,4,4,True,1.0,True,Mario Andretti,Mario Andretti
+4hop3__152056_698586_1926_54362,4,1,True,1.0,True,Shawty Lo,Shawty Lo
+4hop3__152056_698586_1926_54362,4,2,True,1.0,True,Atlanta,Atlanta
+4hop3__152056_698586_1926_54362,4,3,True,1.0,True,the Civil War,the Civil War
+4hop3__152056_698586_1926_54362,4,4,False,0.7499999999999999,True,John Bell Hood,Confederate Gen. John Bell Hood
+4hop1__726152_153080_33897_81096,4,1,True,1.0,True,Charles Mingus,Charles Mingus
+4hop1__726152_153080_33897_81096,4,2,False,0.0,True,Nogales,Arizona
+4hop1__726152_153080_33897_81096,4,3,False,0.0,True,Tucson,Phoenix
+4hop1__726152_153080_33897_81096,4,4,False,0.0,True,Johnny Rutherford,Mario Andretti
+4hop2__161602_474028_88460_21063,4,1,True,1.0,True,Thailand,Thailand
+4hop2__161602_474028_88460_21063,4,2,True,1.0,True,Laos,Laos
+4hop2__161602_474028_88460_21063,4,3,False,0.0,True,Indian Ocean,Myanmar
+4hop2__161602_474028_88460_21063,4,4,False,0.6,True,Yangon Stock Exchange,Yangon Stock Exchange Joint Venture Co. Ltd
+4hop3__15567_29339_508306_70744,4,1,True,1.0,True,Georgia,Georgia
+4hop3__15567_29339_508306_70744,4,2,True,1.0,True,South Carolina,South Carolina
+4hop3__15567_29339_508306_70744,4,3,False,0.0,True,South Carolina,Clemson
+4hop3__15567_29339_508306_70744,4,4,False,0.0,True,Clemson,University of South Carolina
+4hop1__638988_17130_70784_79935,4,1,False,0.0,True,Iran,Israel
+4hop1__638988_17130_70784_79935,4,2,True,1.0,True,the Middle East,Middle East
+4hop1__638988_17130_70784_79935,4,3,False,0.0,True,Arabian Peninsula,Kingdom of Saudi Arabia
+4hop1__638988_17130_70784_79935,4,4,True,1.0,True,1930,1930
+4hop2__567956_39078_8987_8974,4,1,True,1.0,True,Czechoslovakia,Czechoslovakia
+4hop2__567956_39078_8987_8974,4,2,False,0.0,True,Pinkerton Agency,The Army
+4hop2__567956_39078_8987_8974,4,3,False,0.0,True,invasion of Czechoslovakia,Yugoslavia
+4hop2__567956_39078_8987_8974,4,4,False,0.5,True,Paraguay,Alfredo Stroessner's Paraguay
+4hop1__236903_153080_159767_81096,4,1,True,1.0,True,Charles Mingus,Charles Mingus
+4hop1__236903_153080_159767_81096,4,2,False,0.0,True,Nogales,Arizona
+4hop1__236903_153080_159767_81096,4,3,True,1.0,True,Phoenix,Phoenix
+4hop1__236903_153080_159767_81096,4,4,False,0.0,True,Johnny Rutherford,Mario Andretti
+4hop3__650050_88460_30152_20999,4,1,True,1.0,True,Laos,Laos
+4hop3__650050_88460_30152_20999,4,2,False,0.0,True,the Indian Ocean,Myanmar
+4hop3__650050_88460_30152_20999,4,3,True,1.0,True,Portuguese,the Portuguese
+4hop3__650050_88460_30152_20999,4,4,False,0.0,True,Siam,The dynasty regrouped and defeated the Portuguese
+4hop1__58323_375563_161848_84681,4,1,True,1.0,True,Markus Zusak,Markus Zusak
+4hop1__58323_375563_161848_84681,4,2,True,1.0,True,Australia,Australia
+4hop1__58323_375563_161848_84681,4,3,True,1.0,True,New Zealand,New Zealand
+4hop1__58323_375563_161848_84681,4,4,True,1.0,True,13 December 1642,13 December 1642
+4hop1__105401_17130_70784_79935,4,1,True,1.0,True,Israel,Israel
+4hop1__105401_17130_70784_79935,4,2,True,1.0,True,the Middle East,Middle East
+4hop1__105401_17130_70784_79935,4,3,False,0.0,True,Arabian Peninsula,Kingdom of Saudi Arabia
+4hop1__105401_17130_70784_79935,4,4,True,1.0,True,1930,1930
+4hop1__47210_53706_795904_580996,4,1,True,1.0,True,California,California
+4hop1__47210_53706_795904_580996,4,2,True,1.0,True,Samuel Brannan,Samuel Brannan
+4hop1__47210_53706_795904_580996,4,3,True,1.0,True,Sacramento,Sacramento
+4hop1__47210_53706_795904_580996,4,4,False,0.0,True,Twin Rivers Unified School District,Rio Linda
+4hop2__797545_14670_8987_8974,4,1,True,1.0,True,Czechoslovakia,Czechoslovakia
+4hop2__797545_14670_8987_8974,4,2,False,0.0,True,U.S,the Army
+4hop2__797545_14670_8987_8974,4,3,False,0.0,True,the invasion of Czechoslovakia,Yugoslavia
+4hop2__797545_14670_8987_8974,4,4,False,0.5,True,Paraguay,Alfredo Stroessner's Paraguay
+4hop1__146971_698949_157828_162309,4,1,True,1.0,True,Belgrade,Belgrade
+4hop1__146971_698949_157828_162309,4,2,True,1.0,True,Serbian,Serbian
+4hop1__146971_698949_157828_162309,4,3,False,0.0,True,Serbia,Kosovo
+4hop1__146971_698949_157828_162309,4,4,True,1.0,True,2016,2016
+4hop3__220945_88460_30152_20999,4,1,True,1.0,True,Laos,Laos
+4hop3__220945_88460_30152_20999,4,2,False,0.0,True,the Mekong River,Myanmar
+4hop3__220945_88460_30152_20999,4,3,True,1.0,True,the Portuguese,the Portuguese
+4hop3__220945_88460_30152_20999,4,4,False,0.0,True,a Meithei,The dynasty regrouped and defeated the Portuguese
+4hop1__708184_153080_159767_81096,4,1,True,1.0,True,Charles Mingus,Charles Mingus
+4hop1__708184_153080_159767_81096,4,2,False,0.0,True,Nogales,Arizona
+4hop1__708184_153080_159767_81096,4,3,True,1.0,True,Phoenix,Phoenix
+4hop1__708184_153080_159767_81096,4,4,True,1.0,True,Mario Andretti,Mario Andretti
