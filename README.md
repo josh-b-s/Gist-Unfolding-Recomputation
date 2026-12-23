@@ -2,6 +2,8 @@
 
 A small study of long-context recall on one T4, using Llama-3.2-3B and MuSiQue.
 
+LoRA adapter weights: https://drive.google.com/drive/folders/1Wxw6baTRUgqaE35yQioMPH0tvl0obFU8?usp=drive_link
+
 ## Summary
 I mask attention so that each line of a document is summarised by its newline token, the "gist". After reading the whole context once, the model keeps the gists and drops almost everything else. For a question, the attention on the gists picks paragraphs, and only those are rebuilt from text and read in full.
 
